@@ -7,8 +7,8 @@ pipeline{
      echo 'Building_project'
     }
    }
-   steps('Test'){
-    stage{
+   stage('Test'){
+    steps{
      echo 'Testing_done'
     }
    }
